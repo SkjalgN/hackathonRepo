@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.VisualStudio.JavaScript.Sdk/1.0.2752196">
+  <!-- Include tool service source files -->
+  <ItemGroup>
+    <Content Include="package.json" />
+    <Content Include="tsconfig.json" />
+    <Content Include="src\**\*.ts" />
+    <Content Include="README.md" />
+  </ItemGroup>
+</Project>
